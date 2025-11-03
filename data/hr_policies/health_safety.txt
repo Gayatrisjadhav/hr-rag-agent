@@ -1,0 +1,4 @@
+PolicyID: HR010
+Section 10.1 - Medical Insurance: All employees are covered under company health insurance from the date of joining.
+Section 10.2 - Emergency: Emergency contact details must be updated in the HRMS portal.
+Section 10.3 - Fire Drills: Safety drills will be conducted quarterly.

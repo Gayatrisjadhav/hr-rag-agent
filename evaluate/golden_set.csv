@@ -1,0 +1,31 @@
+id,question,expected_answer,expected_source,category,difficulty
+1,What is the maximum number of paid leaves allowed per year?,Employees are entitled to 18 paid leaves per calendar year.,Leave Policy Section 3.1,Leave Policy,Easy
+2,Are unused paid leaves carried forward to the next year?,Yes, up to 10 unused paid leaves can be carried forward.,Leave Policy Section 3.2,Leave Policy,Medium
+3,What is the company’s policy on maternity leave?,Female employees are entitled to 26 weeks of paid maternity leave as per government norms.,Leave Policy Section 4.1,Leave Policy,Easy
+4,Can paternity leave be extended beyond the standard duration?,No, paternity leave is limited to 10 working days and cannot be extended.,Leave Policy Section 4.2,Leave Policy,Medium
+5,What are the working hours for employees?,Standard working hours are 9 AM to 6 PM with a one-hour lunch break.,Working Hours Policy 2.1,Work Hours,Easy
+6,How is overtime compensated?,Overtime beyond regular hours is compensated at 1.5 times the hourly rate.,Compensation Policy 5.2,Compensation,Medium
+7,What is the notice period for resignation?,The standard notice period is 30 days for all full-time employees.,HR Policy Section 6.1,HR Policy,Easy
+8,Can an employee buy back notice period?,Yes, employees can pay the equivalent salary to reduce the notice period duration.,HR Policy Section 6.2,HR Policy,Hard
+9,What is the company’s dress code policy?,Business casuals are required from Monday to Thursday; casual wear is allowed on Fridays.,Code of Conduct 7.3,Conduct,Easy
+10,How are performance bonuses calculated?,Performance bonuses are based on annual review scores and company profitability.,Performance Policy 8.1,Performance,Hard
+11,What is the procedure for claiming medical reimbursement?,Employees must submit original bills and the medical claim form within 15 days.,Benefits Policy 9.4,Benefits,Medium
+12,Are remote work options available?,Yes, employees may apply for remote work with manager approval.,Remote Work Policy 10.2,Work Flexibility,Medium
+13,How often are salary appraisals conducted?,Salary appraisals are conducted annually based on performance reviews.,Compensation Policy 11.1,Compensation,Easy
+14,Who is eligible for travel allowance?,Employees traveling for official duties are eligible for travel allowance as per grade level.,Expense Policy 12.3,Expense Policy,Medium
+15,What is the disciplinary action for repeated late arrivals?,Three late arrivals in a month result in a written warning.,Conduct Policy 13.1,Conduct,Medium
+16,Can employees encash unused earned leaves?,Yes, employees can encash up to 10 unused earned leaves annually.,Leave Policy Section 3.5,Leave Policy,Hard
+17,What is the company’s policy on official holidays?,The company observes 12 national and festival holidays each year.,Holiday Policy 2.3,Leave Policy,Easy
+18,Is attendance tracking automated?,Yes, attendance is tracked digitally using the HRMS system.,HR Systems Policy 14.2,HR Policy,Medium
+19,What is the retirement age for employees?,Employees retire upon reaching the age of 60 years.,HR Policy Section 15.1,HR Policy,Easy
+20,Can employees take a sabbatical?,Employees with over 5 years of service may apply for a sabbatical up to 6 months.,Career Policy 16.4,Work Flexibility,Hard
+21,What are the benefits of the Employee Assistance Program?,It offers confidential counseling, wellness sessions, and stress management support.,Benefits Policy 9.7,Benefits,Medium
+22,When are salary payments processed each month?,Salaries are processed and credited on the last working day of each month.,Payroll Policy 17.1,Compensation,Easy
+23,How are grievances handled?,Employees can submit grievances through HRMS or directly to HR within 10 days of the issue.,Grievance Policy 18.2,HR Policy,Medium
+24,Can employees refer candidates for open positions?,Yes, the Employee Referral Program allows referrals with cash bonuses upon hiring.,Recruitment Policy 19.1,Recruitment,Easy
+25,What are the internet and email usage guidelines?,Internet and email should be used responsibly for official purposes only.,IT Policy 20.3,Conduct,Medium
+26,What happens if an employee violates the code of conduct?,Depending on severity, disciplinary actions include warnings or termination.,Conduct Policy 21.5,Conduct,Hard
+27,Are training programs mandatory?,Yes, mandatory compliance and skill trainings must be completed each quarter.,Training Policy 22.1,Learning & Development,Medium
+28,Can employees transfer to other departments?,Yes, internal transfers are allowed based on skill match and managerial approval.,Transfer Policy 23.3,HR Policy,Medium
+29,What is the company’s policy on data privacy?,All employee and client data must be stored securely and not shared externally.,Data Privacy Policy 24.1,Compliance,Hard
+30,How can employees apply for expense reimbursement?,Employees can submit receipts and expense details via HRMS within 7 working days.,Expense Policy 12.4,Expense Policy,Easy

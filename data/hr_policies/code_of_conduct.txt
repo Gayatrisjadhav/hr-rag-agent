@@ -1,0 +1,4 @@
+PolicyID: HR005
+Section 5.1 - Professional Behavior: Employees are expected to treat colleagues with respect and integrity.
+Section 5.2 - Confidentiality: Sharing of company data without authorization is strictly prohibited.
+Section 5.3 - Harassment: Any form of harassment or discrimination will lead to disciplinary action.

@@ -1,0 +1,4 @@
+PolicyID: HR002
+Section 2.1 - Eligibility: Employees who have completed at least 6 months of service can apply for remote work.
+Section 2.2 - Duration: Work-from-home can be approved for a maximum of 3 days per week.
+Section 2.3 - Equipment: The company will provide a laptop and VPN access for remote employees.

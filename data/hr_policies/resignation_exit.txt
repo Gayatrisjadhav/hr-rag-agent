@@ -1,0 +1,4 @@
+PolicyID: HR007
+Section 7.1 - Notice Period: Employees must serve a 30-day notice before resignation.
+Section 7.2 - Clearance: All assets (ID, laptop) must be returned before final settlement.
+Section 7.3 - Exit Interview: Conducted by HR to gather feedback from the departing employee.

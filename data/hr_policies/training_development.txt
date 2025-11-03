@@ -1,0 +1,4 @@
+PolicyID: HR008
+Section 8.1 - Training Hours: Employees are entitled to 20 hours of company-sponsored training per year.
+Section 8.2 - Certification Support: Certification fees up to ₹20,000 per year can be reimbursed.
+Section 8.3 - Skill Development: Online learning access is provided through LinkedIn Learning.

@@ -1,0 +1,4 @@
+PolicyID: HR009
+Section 9.1 - Travel: Employees are eligible for reimbursement of travel expenses for official trips.
+Section 9.2 - Food: Meals during travel are reimbursable up to ₹1,000 per day.
+Section 9.3 - Claims: All claims must be submitted within 30 days with valid receipts.

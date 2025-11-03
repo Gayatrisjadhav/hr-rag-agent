@@ -1,0 +1,4 @@
+PolicyID: HR003
+Section 3.1 - Work Hours: Employees must log in between 9:00 AM and 6:00 PM, Monday to Friday.
+Section 3.2 - Late Arrival: Three late arrivals in a month will lead to a written warning.
+Section 3.3 - Overtime: Overtime must be pre-approved by the reporting manager and will be compensated as per labor laws.

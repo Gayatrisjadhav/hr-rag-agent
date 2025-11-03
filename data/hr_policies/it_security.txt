@@ -1,0 +1,4 @@
+PolicyID: HR006
+Section 6.1 - Password Policy: Passwords must be changed every 60 days.
+Section 6.2 - Data Access: Access to sensitive data is granted based on job role and requires manager approval.
+Section 6.3 - External Devices: Usage of external USB drives is not permitted on company systems.

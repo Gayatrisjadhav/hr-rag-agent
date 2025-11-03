@@ -1,0 +1,4 @@
+PolicyID: HR004
+Section 4.1 - General: Employees must dress in business casual attire during weekdays.
+Section 4.2 - Friday: Smart casuals are permitted on Fridays.
+Section 4.3 - Prohibited Attire: Torn jeans, shorts, or flip-flops are not allowed.
